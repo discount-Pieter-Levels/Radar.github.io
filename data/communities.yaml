@@ -277,7 +277,7 @@
     - AI journalism
   format: null
   cost: null
-  status: open
+  status: closed
   deadline: '2026-11-22'
   amount: null
   added: '2026-11-01'
@@ -296,7 +296,7 @@
     - AI
   format: In-person (Washington, DC)
   cost: null
-  status: open
+  status: closed
   deadline: '2026-11-22'
   amount: null
   added: '2026-11-01'
